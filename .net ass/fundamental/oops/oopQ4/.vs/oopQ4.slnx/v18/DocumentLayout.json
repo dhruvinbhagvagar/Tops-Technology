@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Tops Tech\\.net ass\\fundamental\\oopQ4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F231AF3-F8D2-4464-9F2C-9DC553958E39}|oopQ4\\oopQ4.csproj|c:\\tops tech\\.net ass\\fundamental\\oopq4\\oopq4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F231AF3-F8D2-4464-9F2C-9DC553958E39}|oopQ4\\oopQ4.csproj|solutionrelative:oopq4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Tops Tech\\.net ass\\fundamental\\oopQ4\\oopQ4\\Program.cs",
+              "RelativeDocumentMoniker": "oopQ4\\Program.cs",
+              "ToolTip": "C:\\Tops Tech\\.net ass\\fundamental\\oopQ4\\oopQ4\\Program.cs",
+              "RelativeToolTip": "oopQ4\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:58:09.519Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

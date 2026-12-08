@@ -1,0 +1,42 @@
+1. Name 5 IT job roles and write one line about what each role does.
+
+1. Software Developer – Designs, writes, and maintains software applications.
+2. Web Developer – Builds and maintains websites and web applications.
+3. Data Scientist – Analyzes data to find insights and support business decisions.
+4. UI/UX Designer – Designs user-friendly and visually appealing interfaces.
+5. Quality Assurance (QA) Tester – Tests software to find bugs and ensure it works correctly.
+
+
+2. List 3 product companies and 3 service companies with one example of work each does.
+ Product Companies
+1. Microsoft – Develops the Windows operating system and Microsoft Office.
+2. Google – Builds products like Search, Gmail, and Android.
+3. Adobe – Creates software such as Photoshop and Acrobat.
+ Service Companies
+1. Tata Consultancy Services (TCS) – Provides software development and IT consulting services.
+2. Infosys – Offers digital transformation and software development services.
+3. Wipro – Provides cloud, cybersecurity, and IT support services.
+
+3. Write the full forms and one-line use of: GitHub, Slack, Jira, IDE, API.
+
+| Term   | Full Form                                                                                                            
+| ------ | ------------------------------------------------------------------ 
+| GitHub | Git + Hub (no official acronym)                                  
+| Slack  | Searchable Log of All Communication and Knowledge 
+| Jira   | (Not an acronym)                                
+| IDE    | Integrated Development Environment                                                  
+| API    | Application Programming Interface                               
+
+4. Name any 5 programming languages and mention one popular use case for each.
+
+| Programming Language | Popular Use Case                  |
+| -------------------- | --------------------------------- |
+| Python               | Data Science and Machine Learning |
+| Java                 | Android App Development           |
+| JavaScript           | Interactive Web Development       |
+| C++                  | Game Development                  |
+| SQL                  | Managing and querying databases   |
+
+5. What is the difference between a developer and a tester? (2 lines)
+A developer writes and maintains the code to build software applications.
+A tester checks the software for bugs, verifies functionality, and ensures quality before release.

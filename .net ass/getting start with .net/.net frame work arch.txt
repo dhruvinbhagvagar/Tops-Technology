@@ -1,0 +1,42 @@
+1)   
+          APPLICATION LAYER      
+      (Web Apps, Desktop Apps)   
+                  v
+    
+       BCL - BASE CLASS LIBRARY  
+     (Strings, Files, Collections)
+                  v
+
+        CLR - COMMON LANGUAGE       
+        (environment provider)               
+                (JIT)     
+                  v 
+          OPERATING SYSTEM       
+              (Windows)          
+2)
+	          CLR	                           BCL	                                Application Layer	          
+-Common Language Runtime	           Base Class Library          	                Application Layer
+-runs the program                          Provides ready-made code	                Builds applications
+-Memory and execution management	   File, string and collection operations	Handles user interaction
+-Example,JIT Compiler	                   System.String	                        Zomato application
+
+
+
+3)
+The .NET Framework supports multiple programming languages because,
+it provides a common runtime environment called CLR.
+Different languages have their own compilers, 
+which convert code into MSIL (Microsoft Intermediate Language).
+The CLR executes this MSIL code using the JIT compiler.
+Therefore, developers can use different languages to build applications on the .NET Framework.
+Ex:
+1. C#
+2. VB.NET
+
+4)
+If Zomato were built using .NET Framework, different layers would perform different tasks.
+Example:
+- Application Layer: User searches for pizza and places an order.
+- BCL: Provides classes to handle data and database operations.
+- CLR: Executes the code and manages memory.
+- Database: Stores customer details and order information.

@@ -1,0 +1,37 @@
+1)Six Main Phases of SDLC – Example of Instagram
+
+1. Planning	           Instagram's team decides to develop a photo and video-sharing application.
+2. Requirement Analysis	   The team identifies features like login, uploading photos, likes, comments and messaging.
+3. Design	           Developers design the user interface, database and application structure.
+4. Development             Programmers write code to develop Instagram's features.
+5. Testing	           The testing team checks login, uploading, messaging and fixes bugs.
+6. Deployment              Instagram is launched for users, and the team provides updates and fixes issues regularly.
+
+2) Difference Between Waterfall and Agile SDLC Models
+
+        Waterfall Model	                                             Agile Model
+Follows a step-by-step approach.                            Follows an iterative approach.
+Requirements are decided at the beginning.	            Requirements can change during development.
+Testing is mainly done after development.	            Testing is done continuously.
+Changes are difficult and costly.	                    Changes can be made easily.
+Customer feedback is usually taken at specific stages.	    Customer feedback is taken regularly.
+Real-life examples:
+- Waterfall : Developing a basic booking system for BookMyShow with fixed requirements and a predefined development plan.
+- Agile     : Flipkart regularly introduces new features, improves its interface and updates its app based on customer feedback.
+
+
+3) SDLC Phases for Developing Live Order Tracking in a Food Delivery App (Swiggy)
+SDLC Phase	     Activities Performed
+1. Planning	          Decide to develop a Live Order Tracking feature to help customers track their food delivery.
+2. Requirement Analysis	  Identify requirements such as GPS location, delivery partner details, estimated arrival time and order status.
+3. Design 	          Design the tracking screen, map interface and database structure.
+4. Development	          Developers integrate GPS, maps and real-time location updates into the application.
+5. Testing	          Test location accuracy, map updates, estimated delivery time and possible errors.
+6. Deployment       	  Launch the feature for users, monitor performance and fix bugs through regular updates.
+
+4)Interview-Style Question: Best SDLC Model for a Social Media Startup
+Answer: Agile Model
+I would choose the Agile SDLC model for a startup developing a new social media application. 
+Agile allows the team to develop and launch features in small stages. 
+Since startup requirements can change frequently, Agile makes it easier to modify features based on user feedback.
+It also helps the team release updates quickly and improve the application continuously.

@@ -1,0 +1,16 @@
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\bin\Debug\net10.0\oopQ5.exe
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\bin\Debug\net10.0\oopQ5.deps.json
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\bin\Debug\net10.0\oopQ5.runtimeconfig.json
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\bin\Debug\net10.0\oopQ5.runtimeconfig.dev.json
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\bin\Debug\net10.0\oopQ5.dll
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\bin\Debug\net10.0\oopQ5.pdb
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\obj\Debug\net10.0\oopQ5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\obj\Debug\net10.0\oopQ5.AssemblyInfoInputs.cache
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\obj\Debug\net10.0\oopQ5.AssemblyInfo.cs
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\obj\Debug\net10.0\oopQ5.csproj.CoreCompileInputs.cache
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\obj\Debug\net10.0\oopQ5.dll
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\obj\Debug\net10.0\refint\oopQ5.dll
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\obj\Debug\net10.0\oopQ5.pdb
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\obj\Debug\net10.0\oopQ5.genruntimeconfig.cache
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\obj\Debug\net10.0\ref\oopQ5.dll
+C:\Tops Tech\.net ass\fundamental\oopQ5\oopQ5\obj\Debug\net10.0\oopQ5.csproj.Up2Date

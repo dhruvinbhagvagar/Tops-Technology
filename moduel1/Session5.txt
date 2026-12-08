@@ -1,0 +1,73 @@
+1. Write the Git command for each:
+
+| Task                    | Git Command                      |
+| ----------------------- | -------------------------------- |
+| Initialize a repository | `git init`                       |
+| Stage all files         | `git add .`                      |
+| Commit with a message   | `git commit -m "Initial commit"` |
+| Push to remote          | `git push origin main`           |
+| Pull latest changes     | `git pull origin main`           |
+
+2. What is the difference between `git fetch` and `git pull`? (2 lines)
+
+`git fetch`downloads the latest changes from the remote repository but does **not** merge them into your current branch.
+`git pull` downloads the latest changes and automatically merges them into your current branch.
+
+3. Create a new GitHub repository, push any small text file from your local system, and share the repo link.
+I can't create a repository or push files to your GitHub account on your behalf.
+You can do it using these commands:
+bash
+
+# Create a new folder
+mkdir demo-repo
+cd demo-repo
+
+# Initialize Git
+git init
+
+# Create a text file
+echo "Hello GitHub!" > hello.txt
+
+# Stage and commit
+git add .
+git commit -m "Initial commit"
+
+# Add your GitHub repository as remote
+
+
+# Rename branch (if needed)
+git branch -M main
+
+# Push to GitHub
+git push -u origin main
+After pushing, your repository link will look like
+
+
+Replace `YOUR_USERNAME` with your GitHub username.
+
+4. What is the difference between a Fork and a Pull Request? (2 lines)
+A Fork is your own copy of someone else's GitHub repository, allowing you to make changes independently.
+A Pull Request (PR) is a request to merge your changes into the original repository.
+
+
+5. Create a new branch named `feature-test`, make one commit on it, and merge it back to the `main` branch. Write the commands you used.
+bash
+Create and switch to a new branch
+git checkout -b feature-test
+
+Make changes (example)
+echo "New feature" >> hello.txt
+
+Stage and commit
+git add hello.txt
+git commit -m "Add feature-test changes"
+
+Switch back to main
+git checkout main
+
+Merge the branch
+git merge feature-test
+
+(Optional) Delete the branch after merging
+git branch -d feature-test
+```

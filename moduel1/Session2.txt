@@ -1,0 +1,27 @@
+1. What are the three main layers of software architecture? Write one line about each.
+
+1.Presentation Layer (UI)– Displays information to users and accepts their input.
+2.Business Logic Layer– Processes data and implements the application's rules and functionality.
+3.Data Layer (Database Layer)– Stores, retrieves, and manages the application's data.
+
+
+2. Define client and server in your own words with one real-life example.
+Client – A device or application that requests information or services from another computer.
+Server – A computer or system that provides information or services to clients.
+Real-life example: When you open YouTube on your phone, your phone is the client,
+and YouTube's computers that send the videos are the server.
+
+3. Write 2 differences each between desktop apps, web apps, and mobile apps.
+
+| Desktop Apps                                          | Web Apps                                   | Mobile Apps                                                     |
+| ----------------------------------------------------- | ------------------------------------------ | --------------------------------------------------------------- |
+| Installed directly on a computer.                     | Run in a web browser without installation. | Installed on smartphones or tablets.                            |
+| Can work without the internet (depending on the app). | Usually require an internet connection.    | Can use phone features like the camera, GPS, and notifications. |
+
+
+4. Name any 3 databases and mention whether each is SQL or NoSQL.
+| Database   | Type  |
+| ---------- | ----- |
+| MySQL      | SQL   |
+| PostgreSQL | SQL   |
+| MongoDB    | NoSQL |

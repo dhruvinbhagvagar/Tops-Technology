@@ -1,0 +1,20 @@
+2)
+Website   	-   www.flipkart.com
+Request Method	-  GET
+Status Code	-   200 OK
+Content-Type	-  text/html; charset=utf-8
+
+3)Importance of  Client-Server Standards is as follow:
+Following client-server standards is important because it ensures proper communication between the browser and server. 
+It helps applications like Zomato and BookMyShow exchange data correctly and securely. 
+It reduces errors such as login failures, payment problems and incorrect information.
+It also improves performance, reliability and user experience.
+
+4)Ex 1: Instagram – Login Problem
+- When we enter our username and password, Instagram sends the details to the server.
+- If the server does not receive the request properly, login may fail.
+- The user cannot access their Instagram account.
+Ex 2: Swiggy – Order Problem
+- When we place an order, the app sends order details to the server.
+- If communication fails, the order may not be placed or confirmed.
+- The user may not know whether their food order was successful.
